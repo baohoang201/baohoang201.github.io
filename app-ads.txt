@@ -162,3 +162,4 @@ xandr.com, 13799, RESELLER
 rubiconproject.com, 24752, RESELLER, 0bfd66d529a55807
 triplelift.com, 14709, RESELLER, 6c33edb13117fd86
 playdigo.com, 1965, RESELLER
+facebook.com, 2273959076141314, DIRECT, c3e20eee3f780d68
